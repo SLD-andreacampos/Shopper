@@ -584,7 +584,7 @@ Configurar formularios complejos, organizarlos en secciones, definir campos y de
    ![Paso 1: Configuración y pestañas del editor de Formularios Avanzados](assets/screenshots/formularios-avanzados-nuevo.png)
 2. Define si se registrarán horas y coordenadas, si habrá alertas y, cuando proceda, los destinatarios.
    ![Paso 2: Configuración y pestañas del editor de Formularios Avanzados](assets/screenshots/formularios-avanzados-nuevo.png)
-3. Continúa a Estructura y control. Añade secciones con un nombre claro y ordénalas según el trabajo de campo.
+3. Continúa a Estructura, control y programación. Añade secciones con un nombre claro y ordénalas según el trabajo de campo.
    ![Paso 3: Configuración y pestañas del editor de Formularios Avanzados](assets/screenshots/formularios-avanzados-nuevo.png)
 4. Añade campos dentro de cada sección. Indica Nombre del campo, Tipo de campo y descripción; activa solo las opciones necesarias.
    ![Paso 4: Configuración y pestañas del editor de Formularios Avanzados](assets/screenshots/formularios-avanzados-nuevo.png)
@@ -598,9 +598,19 @@ Configurar formularios complejos, organizarlos en secciones, definir campos y de
    ![Paso 8: Listado y acciones de Formularios Avanzados](assets/screenshots/formularios-avanzados-listado.png)
 9. Activa el formulario y comprueba su disponibilidad con un usuario del rol asignado.
    ![Paso 9: Listado y acciones de Formularios Avanzados](assets/screenshots/formularios-avanzados-listado.png)
+### Programar, auditar y exportar Formularios Avanzados
+1. Entra en **2. Estructura, control y programación** y localiza el bloque **Programación**.  
+   ![Bloque Programación](assets/screenshots/formularios-avanzados-programacion-444.png)
+2. Selecciona **Sí** e indica las fechas y horas de activación y desactivación.  
+   ![Fechas y horas programadas](assets/screenshots/formularios-avanzados-fechas-programacion-444.png)
+3. En el listado, consulta las columnas de fecha y usuario para activación, desactivación y programación.  
+   ![Auditoría de programación](assets/screenshots/formularios-avanzados-auditoria-programacion-444.png)
+4. Abre el menú de opciones y pulsa **Exportar** para descargar el listado.  
+   ![Exportar Formularios Avanzados](assets/screenshots/formularios-avanzados-menu-exportar-444.png)
+
 ### Diseñar secciones, campos y dependencias
-1. Completa Configuración y Estructura y control; después abre 3. Diseño.  
-   ![Estructura y control](assets/screenshots/formularios-avanzados-02-estructura-control.png)
+1. Completa Configuración y Estructura, control y programación; después abre 3. Diseño.  
+   ![Estructura, control y programación](assets/screenshots/formularios-avanzados-02-estructura-control.png)
 2. En Diseño puedes buscar, previsualizar y utilizar Añadir.  
    ![Paso Diseño](assets/screenshots/formularios-avanzados-03-diseno.png)
 3. Añadir ofrece Sección, Campo y Dependencias.  
@@ -887,6 +897,18 @@ Consultar la ruta, iniciar y cerrar visitas y cumplimentar Formularios Avanzados
 
 > **Capturas reales autorizadas.** Las pantallas proceden del Google Site de Aracne Shopper para el rol Promotor y contienen datos ficticios de demostración. La disposición puede variar según la versión de la aplicación y el dispositivo.
 
+### Añadir establecimientos a la ruta (versión 4.4.4)
+1. En la Agenda, abre la ruta y pulsa **Añadir establecimientos**.  
+   ![Acceso a Añadir establecimientos](assets/screenshots/promotor-agenda-anadir-establecimientos-444.png)
+2. Revisa **Disponibles** y desplázate por el listado, que se carga progresivamente.  
+   ![Establecimientos disponibles](assets/screenshots/promotor-establecimientos-disponibles-444.png)
+3. Marca los establecimientos: quedan separados en **Seleccionados** y **Disponibles**.  
+   ![Establecimiento seleccionado](assets/screenshots/promotor-establecimiento-seleccionado-444.png)
+4. Busca por nombre; la selección se conserva en la parte superior.  
+   ![Búsqueda con selección conservada](assets/screenshots/promotor-busqueda-con-seleccion-444.png)
+5. Usa el acceso flotante **Seleccionados** para volver arriba y revisa el contador antes de pulsar **Añadir**.  
+   ![Acceso flotante a Seleccionados](assets/screenshots/promotor-carga-progresiva-boton-subir-444.png)
+
 ### Descarga y acceso
 1. Descarga la aplicación desde la tienda de tu dispositivo.
    ![Paso 1: Descarga de Aracne Shopper en la tienda del dispositivo](assets/screenshots-promotor/primeros-01.png)
@@ -1078,7 +1100,7 @@ Cada procedimiento enlaza su plantilla correspondiente. La página Primeros paso
 
 **¿Dónde añado secciones, campos y dependencias?**
 
-En Formularios Avanzados, completa Configuración y Estructura y control; después abre Diseño y utiliza Añadir. [Abrir procedimiento](formularios-avanzados.html#disenar-secciones-campos-y-dependencias).
+En Formularios Avanzados, completa Configuración y Estructura, control y programación; después abre Diseño y utiliza Añadir. [Abrir procedimiento](formularios-avanzados.html#disenar-secciones-campos-y-dependencias).
 
 **¿Qué tipos de campo puedo utilizar?**
 

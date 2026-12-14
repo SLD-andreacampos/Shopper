@@ -570,6 +570,8 @@ Los horarios permiten generar jornadas; las jornadas se consultan por periodo; F
 
 **Operaciones relacionadas:** Empleados y ausencias, Promotor y app móvil, Planificador de rutas
 
+**Vídeo completo:** [Jornadas y Fichajes · Back Office y app](assets/videos/aracne-shopper-fichajes-dinamico-v6.mp4) · [Subtítulos en español](assets/videos/aracne-shopper-fichajes-dinamico-v6.srt)
+
 ## 8. Formularios Avanzados
 <a id="formularios-avanzados"></a>
 
@@ -1021,7 +1023,7 @@ Permite registrar desplazamientos realizados fuera del horario para que queden r
    ![Paso 3: Ruta con estado Completado](assets/screenshots-promotor/tracking-08.png)
 
 
-**Vídeos para Promotor:** [Abrir la videoteca](pages/videos-formativos.html#promotor).
+**Vídeos para Promotor:** [Abrir la formación completa de Jornadas y Fichajes](pages/videos-formativos.html#formacion-completa) · [Abrir la videoteca de Promotor](pages/videos-formativos.html#promotor).
 <!-- FAQ-START -->
 ## Preguntas frecuentes
 <a id="preguntas-frecuentes"></a>
@@ -1147,7 +1149,14 @@ Comprueba el cargo del usuario y los permisos de la pestaña App dentro de Gesti
 ## 14. Vídeos formativos
 <a id="videos-formativos"></a>
 
-Los 19 vídeos oficiales están agrupados por audiencia. En la versión HTML pueden reproducirse en la videoteca; aquí se incluyen sus títulos y enlaces completos.
+Los 20 vídeos oficiales están agrupados por audiencia. En la versión HTML pueden reproducirse en la videoteca; aquí se incluyen sus títulos y enlaces completos.
+
+### Formación completa: Jornadas y Fichajes
+
+Recorrido narrado que conecta la configuración de Back Office con la operativa real de la aplicación móvil.
+
+- **Jornadas y Fichajes · Back Office y app** — [Abrir vídeo](assets/videos/aracne-shopper-fichajes-dinamico-v6.mp4) · [Subtítulos](assets/videos/aracne-shopper-fichajes-dinamico-v6.srt)
+
 
 ### Promotor
 

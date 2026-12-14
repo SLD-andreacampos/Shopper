@@ -1,0 +1,188 @@
+WEBVTT
+
+00:05.250 --> 00:11.336
+Antes de entrar en el proceso, hay que distinguir la
+ruta operativa de la jornada laboral.
+
+00:11.336 --> 00:16.069
+La ruta organiza qué visitas realiza una persona,
+dónde se encuentran,
+
+00:16.069 --> 00:21.140
+el tiempo en cada establecimiento y el check-in o
+check-out de cada visita.
+
+00:21.140 --> 00:26.415
+La jornada, en cambio, registra cuándo empieza y
+termina el tiempo de trabajo,
+
+00:26.415 --> 00:28.443
+los descansos y las ausencias.
+
+00:28.443 --> 00:31.486
+Son datos relacionados, pero no equivalentes.
+
+00:33.000 --> 00:37.884
+El problema aparece cuando se utiliza la ruta como
+si fuera la jornada.
+
+00:37.884 --> 00:41.324
+La solución es mantener los dos módulos separados.
+
+00:41.324 --> 00:47.309
+Fichajes registra la entrada al comenzar el día, las
+pausas, la salida y las ausencias.
+
+00:47.309 --> 00:51.850
+Rutas continúa gestionando el check-in y check-out
+de las visitas,
+
+00:51.850 --> 00:56.596
+su reprogramación o cancelación y el resto de la
+actividad operativa.
+
+00:56.596 --> 01:00.724
+A partir de aquí nos centraremos exclusivamente en
+Fichajes.
+
+01:02.224 --> 01:05.380
+El proceso sigue cuatro pasos relacionados.
+
+01:05.380 --> 01:08.536
+Primero se configura el horario de trabajo.
+
+01:08.536 --> 01:12.646
+Después se crea una jornada para una fecha y un
+usuario.
+
+01:12.646 --> 01:18.151
+Con esa asignación disponible, el usuario puede
+fichar desde la aplicación.
+
+01:18.151 --> 01:23.876
+Finalmente, el registro se consulta desde la pestaña
+Fichajes del Back Office.
+
+01:25.391 --> 01:29.266
+Comenzamos en Gestión de Fichajes, dentro de
+Horarios.
+
+01:29.266 --> 01:34.719
+Pulsamos Nuevo Horario y escribimos un nombre
+reconocible para la formación.
+
+01:34.719 --> 01:39.312
+Seleccionamos el tipo de jornada y marcamos los días
+laborables.
+
+01:39.312 --> 01:43.904
+A continuación definimos la hora de entrada y la
+hora de salida.
+
+01:43.904 --> 01:47.277
+Después de revisar la configuración, guardamos.
+
+01:47.277 --> 01:52.731
+El nuevo horario queda disponible para utilizarlo en
+las jornadas laborales.
+
+01:54.231 --> 01:57.282
+Pasamos a Jornadas y pulsamos Nueva Jornada.
+
+01:57.282 --> 02:03.106
+Seleccionamos el horario que acabamos de crear e
+indicamos la fecha inicial y final.
+
+02:03.106 --> 02:07.543
+Después elegimos el rol y la persona que recibirá la
+asignación.
+
+02:07.543 --> 02:12.189
+En este ejemplo usamos el nueve de diciembre de dos
+mil veintiséis.
+
+02:12.189 --> 02:18.499
+Al guardar, la jornada de ocho de la mañana a cuatro
+de la tarde queda asociada al usuario.
+
+02:19.999 --> 02:25.216
+Desde el listado de Jornadas también se puede
+corregir una jornada existente.
+
+02:25.216 --> 02:29.417
+Pulsamos el icono del lápiz para abrir Editar
+jornada laboral.
+
+02:29.417 --> 02:35.651
+Aquí podemos modificar la hora de entrada, la hora
+de salida y el inicio y fin del descanso.
+
+02:35.651 --> 02:40.326
+En el ejemplo ajustamos las cuatro marcaciones y
+pulsamos Actualizar.
+
+02:40.326 --> 02:44.595
+Antes de guardar una corrección, conviene comprobar
+el usuario,
+
+02:44.595 --> 02:47.915
+la fecha y la incidencia que justifica el cambio.
+
+02:49.415 --> 02:52.436
+En la aplicación abrimos Jornada o Fichaje.
+
+02:52.436 --> 02:56.934
+La pantalla muestra el horario previsto y el estado
+No iniciado.
+
+02:56.934 --> 02:58.761
+Al pulsar Iniciar jornada,
+
+02:58.761 --> 03:03.891
+la entrada queda registrada y el estado cambia
+inmediatamente a En curso.
+
+03:05.391 --> 03:09.109
+Volvemos al Back Office y abrimos la pestaña
+Fichajes.
+
+03:09.109 --> 03:12.827
+Seleccionamos la misma fecha y localizamos al
+usuario.
+
+03:12.827 --> 03:17.785
+La fila muestra el tiempo imputado frente a las ocho
+horas planificadas.
+
+03:17.785 --> 03:18.680
+De este modo,
+
+03:18.680 --> 03:26.323
+el equipo administrativo puede confirmar que la
+entrada realizada desde la aplicación ha llegado…
+
+03:27.823 --> 03:29.564
+Recuerda la secuencia.
+
+03:29.564 --> 03:30.910
+Crear el horario.
+
+03:30.910 --> 03:32.414
+Asignar la jornada.
+
+03:32.414 --> 03:34.551
+Fichar desde la aplicación.
+
+03:34.551 --> 03:37.717
+Y comprobar el resultado en Back Office.
+
+03:37.717 --> 03:42.784
+Si la jornada no aparece en el móvil, revisa primero
+las fechas,
+
+03:42.784 --> 03:46.425
+el horario asignado y el usuario seleccionado.
+
+03:46.425 --> 03:52.283
+Así se mantiene conectado todo el recorrido de
+Fichajes en Aracne Shopper.

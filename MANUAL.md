@@ -724,26 +724,134 @@ Consultar la agenda de cada usuario, cargar rutas programadas y revisar importac
 
 ### Nuevo módulo de Rutas — Próximamente · Enero 2027
 
-> **Aún no disponible.** Este apartado documenta una funcionalidad en preparación. Todavía no debe utilizarse como procedimiento operativo vigente. Enero de 2027 es la previsión indicada para su disponibilidad y deberá confirmarse cuando se publique la versión correspondiente.
+> **Aún no disponible.** Este apartado documenta una funcionalidad en preparación y verificada en un entorno de validación. Todavía no debe utilizarse como procedimiento operativo vigente. Enero de 2027 es la previsión indicada para su disponibilidad y deberá confirmarse cuando se publique la versión correspondiente.
 
-El nuevo recorrido conecta la planificación del equipo de Back Office con la operativa diaria del promotor y amplía la gestión de rutas desde la aplicación móvil.
+El nuevo recorrido conecta la planificación del equipo de Back Office con la operativa diaria del promotor. Todo el contenido siguiente pertenece al mismo submódulo **Nuevo módulo de Rutas**.
 
-- Un promotor puede consultar varias rutas y cada ruta puede contener varias visitas.
+- Un promotor puede tener varias rutas y cada ruta puede contener varias visitas.
 - Back Office permite crear rutas, añadir establecimientos, calcular el recorrido y comparar una alternativa optimizada.
 - Con los permisos correspondientes, la app permite crear o modificar rutas, copiar una ruta y añadir establecimientos.
 - Los horarios de las visitas son teóricos: sirven para planificar, pero no restringen la hora real del check-in.
-- La ejecución móvil contempla check-in, check-out, cancelación y actualización mediante Importar Datos.
+- La ejecución móvil contempla check-in, check-out, cancelación y cierre automático por geopermanencia.
 - Los estados verificados son Programada, Completada, Reagendada, Cancelada y CheckOut Auto.
 
-**Condiciones y comprobaciones previstas:**
+#### Vídeo completo
 
-- Back Office debe habilitar **Crear rutas desde la App** y **Añadir más establecimientos a la ruta desde la App**.
-- **Importar Datos** descarga información del servidor a la aplicación; **Sincronizar Datos** gestiona registros locales pendientes hacia el servidor.
-- **CheckOut Auto** depende de la geopermanencia activa y puede cerrar una visita al detectar un alejamiento prolongado del establecimiento.
-- El aviso de creación en la app debe comprobarse después en Agenda y Back Office; el mensaje de éxito por sí solo no confirma la persistencia completa.
-- Rutas organiza la actividad operativa y las visitas. No sustituye a Jornada/Fichajes, que registra el tiempo de trabajo, descansos y ausencias.
+[Abrir vídeo completo](assets/videos/aracne-shopper-rutas-dinamico-v1.mp4) · [Descargar subtítulos](assets/videos/aracne-shopper-rutas-dinamico-v1.srt)
 
-**Vídeo del anticipo:** [Abrir vídeo completo](assets/videos/aracne-shopper-rutas-dinamico-v1.mp4) · [Descargar subtítulos](assets/videos/aracne-shopper-rutas-dinamico-v1.srt)
+El vídeo contiene capítulos sobre presentación, permisos, Back Office, optimización, creación desde la app, estados, Reagendada y resumen final.
+
+#### Qué organiza Rutas y qué registra Fichajes
+
+- **Rutas:** organiza rutas, establecimientos, visitas, orden del recorrido, horarios teóricos y estados de cada visita.
+- **Jornada / Fichajes:** registra entrada, descansos, salida y ausencias. Está relacionado con la actividad diaria, pero no sustituye al módulo de Rutas.
+
+**Jerarquía verificada:** un promotor puede tener varias rutas y cada ruta puede contener varias visitas. Cada visita conserva su propio establecimiento, horario teórico y estado.
+
+#### Preparar los permisos desde Back Office
+
+1. Abre **Panel de Control → Configuración campaña**.
+2. En los permisos de la aplicación móvil, comprueba **Crear rutas desde la App**.
+3. Comprueba también **Añadir más establecimientos a la ruta desde la App**.
+4. Si se utilizará control por ubicación, revisa la geopermanencia y la política configurada para check-in y check-out.
+5. No cambies los permisos únicamente para consultar el manual: cualquier modificación afecta al comportamiento disponible para los promotores.
+
+#### Crear y verificar una ruta desde Back Office
+
+1. Abre **Planificador Ruta** y selecciona al promotor. Revisa el histórico, la paginación y los estados existentes.
+2. Pulsa **Crear ruta** y completa nombre, fecha, color, repetición y la opción que permite editar desde la aplicación.
+3. Añade establecimientos con direcciones válidas. Para comparar recorridos, utiliza ubicaciones próximas y de una misma zona geográfica.
+4. Configura punto de partida y destino, y revisa todas las tarjetas de visita.
+5. Asigna una hora teórica de entrada y salida a cada visita. Estas horas no limitan la hora real del check-in.
+6. Calcula el recorrido original y revisa orden, duración y distancia.
+7. Calcula la alternativa optimizada, compara los dos recorridos y selecciona expresamente la opción que quieras guardar.
+8. Finaliza la creación y comprueba después nombre, fecha, promotor, establecimientos, número de visitas, horarios y estados en el histórico.
+
+**Campos utilizados:** nombre, fecha, color, ruta única o repetición, edición desde la app, establecimientos, origen, destino, horarios teóricos y selección de recorrido original u optimizado.
+
+> **Comprobación obligatoria:** el aviso de creación no basta. La ruta debe volver a localizarse en el histórico con sus visitas y datos completos antes de considerarla persistida.
+
+#### Comparar la ruta original y la optimizada
+
+| Recorrido verificado | Original | Optimizado | Ahorro |
+| --- | --- | --- | --- |
+| Cinco visitas | 1 h 15 min · 36 km | 1 h 3 min · 23,9 km | 12 min · 12,1 km |
+| Seis establecimientos | 1 h 32 min · 47,4 km | 1 h 21 min · 33,5 km | 11 min · 13,9 km |
+
+```text
+Ahorro absoluto = valor original − valor optimizado
+Reducción porcentual = (original − optimizado) ÷ original × 100
+```
+
+En el ejemplo de cinco visitas, el tiempo se reduce un 16 % y la distancia aproximadamente un 33,6 %. En el ejemplo de seis establecimientos, el tiempo se reduce aproximadamente un 12 % y la distancia un 29,3 %. Estos son cálculos comparativos sobre valores observados; la interfaz no expone la fórmula interna del optimizador.
+
+#### Consultar y crear rutas desde la aplicación
+
+1. Abre **Agenda** y utiliza las vistas mensual y diaria para localizar la fecha.
+2. Despliega cada ruta para consultar sus visitas, establecimientos, horarios teóricos y estados.
+3. Pulsa **Nueva ruta** o **Crear nueva ruta**.
+4. Introduce nombre, fecha y color. Decide si será una ruta única o repetida.
+5. Si es repetida, configura intervalo, días y fecha final.
+6. Añade observaciones cuando sean necesarias y pulsa **Agregar visita**.
+7. En el calendario, arrastra dentro de la columna principal para seleccionar la franja. El margen de horas solo desplaza el calendario.
+8. Comprueba las horas, busca el establecimiento, selecciónalo y utiliza la acción de aceptación.
+9. Guarda la visita y repite el procedimiento para incorporar otras visitas.
+10. Revisa todos los datos y pulsa **Crear ruta**.
+
+El mensaje de éxito de la aplicación confirma que la acción fue aceptada en esa pantalla, pero la persistencia completa debe comprobarse después en Agenda y Back Office.
+
+Desde el menú de tres puntos también puede editarse una visita, modificar la ruta, copiar una ruta existente y añadir establecimientos cuando el permiso está activo. Cambiar únicamente el horario teórico puede mantener la visita como **Programada**; no debe describirse automáticamente como Reagendada.
+
+#### Ejecutar las visitas
+
+**Check-in**
+
+1. Abre la visita programada y revisa el establecimiento y el mapa.
+2. Permanece dentro del rango de ubicación configurado.
+3. Pulsa **Iniciar visita** y comprueba la hora real registrada.
+
+**Check-out y Completada**
+
+1. Pulsa **Check-out** y confirma.
+2. Responde **¿Cómo ha ido la visita?** y selecciona el resultado.
+3. Vuelve a Agenda y comprueba **Completada**.
+
+**Cancelar una visita**
+
+1. Pulsa **Cancelar visita**.
+2. Selecciona el motivo real y completa la información necesaria.
+3. Pulsa **Enviar Información** y comprueba **Cancelada**.
+
+**CheckOut Auto**
+
+1. Realiza el check-in dentro de la ubicación válida.
+2. Aléjate más allá de la distancia configurada.
+3. Espera el intervalo real de geopermanencia.
+4. Comprueba el cierre en Back Office y, cuando la aplicación se actualice, la etiqueta **CheckOut Auto**.
+
+El horario planificado es orientativo. La validación del check-in se basa en las condiciones de ubicación configuradas, no en que la hora real coincida con el horario teórico.
+
+#### Estados verificados
+
+| Estado | Qué indica | Comprobación |
+| --- | --- | --- |
+| Programada | La visita está pendiente. | Visible en Agenda y en el histórico. |
+| Completada | Se realizaron check-in y check-out. | Comprobada en la app y Back Office. |
+| Cancelada | La visita fue anulada indicando un motivo. | Comprobada en la app y Back Office. |
+| Reagendada | La visita aparece identificada como reprogramada. | Estado visible; no se atribuye al simple cambio de hora. |
+| CheckOut Auto | La geopermanencia cerró automáticamente la visita. | Comprobado primero en Back Office y después en la app actualizada. |
+
+**En curso** no se incluye como estado de Rutas porque no se observó como etiqueta del catálogo de visitas.
+
+#### Comprobación final
+
+- Comprueba permisos antes de iniciar la formación o desplegar el flujo.
+- Utiliza direcciones válidas y próximas cuando quieras comparar la optimización.
+- Separa los horarios teóricos de las horas reales de check-in y check-out.
+- Después de crear o modificar una ruta, vuelve a localizar el registro exacto en Agenda y Back Office.
+- Verifica cada visita por nombre, fecha, establecimiento y estado; no te limites al mensaje de éxito.
+- Si un registro antiguo no aparece, revisa todas las páginas y fechas disponibles.
+- No confundas Rutas con Jornada/Fichajes ni con Registro de trayectos.
 
 ### Consultar usuarios y contadores
 1. Abre Rutas y localiza al usuario mediante Buscar o los filtros.  

@@ -44,6 +44,17 @@ addEventListener('keydown',e=>{
   }
 });
 
+document.querySelectorAll('[data-video-time]').forEach(button=>button.addEventListener('click',()=>{
+  const wrapper=button.closest('[data-video-chapters]');
+  const video=wrapper?.querySelector('video');
+  const time=Number(button.dataset.videoTime);
+  if(!video||!Number.isFinite(time))return;
+  video.currentTime=time;
+  video.play().catch(()=>{});
+  wrapper.querySelectorAll('[data-video-time]').forEach(item=>item.classList.toggle('active',item===button));
+  video.scrollIntoView({behavior:'smooth',block:'center'});
+}));
+
 const article=document.querySelector('article');
 const headings=article?[...article.querySelectorAll(':scope > h2, :scope > section[data-nav-section] > h2')]:[];
 if(article&&headings.length){
@@ -88,7 +99,7 @@ if(article&&headings.length){
     sections.forEach(({target})=>observer.observe(target));
   }
 
-  document.querySelectorAll('.section-nav a,.nav-submenu a').forEach(link=>link.addEventListener('click',event=>{
+  document.querySelectorAll('.section-nav a,.nav-submenu a,.feature-index a').forEach(link=>link.addEventListener('click',event=>{
     const target=document.querySelector(link.hash);
     if(target){
       event.preventDefault();

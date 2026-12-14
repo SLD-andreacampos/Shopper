@@ -1,0 +1,254 @@
+WEBVTT
+
+1
+00:00:05.100 --> 00:00:16.931
+El nuevo módulo de Rutas conecta la planificación del equipo de Back Office con la operativa diaria del promotor, y añade la posibilidad de crear y modificar rutas directamente desde la aplicación.
+
+2
+00:00:16.931 --> 00:00:22.781
+Antes de entrar en el proceso, hay que distinguir la ruta operativa de la jornada laboral.
+
+3
+00:00:22.781 --> 00:00:32.756
+La ruta organiza qué visitas realiza una persona, dónde se encuentran, el tiempo planificado en cada establecimiento y el check-in o check-out de cada visita.
+
+4
+00:00:32.756 --> 00:00:40.385
+La jornada, en cambio, registra cuándo empieza y termina el tiempo de trabajo, los descansos y las ausencias.
+
+5
+00:00:40.385 --> 00:00:44.212
+Son datos relacionados, pero no equivalentes.
+
+6
+00:00:44.212 --> 00:00:50.591
+Fichajes registra la entrada al comenzar el día, las pausas, la salida y las ausencias.
+
+7
+00:00:50.591 --> 00:01:02.008
+Rutas gestiona la planificación operativa, los establecimientos que debe visitar el promotor, el check-in y check-out de cada visita, su reprogramación o cancelación y sus estados.
+
+8
+00:01:02.008 --> 00:01:06.879
+A partir de aquí nos centraremos exclusivamente en el módulo de Rutas.
+
+9
+00:01:06.879 --> 00:01:12.279
+Un promotor puede tener varias rutas y cada ruta puede contener varias visitas.
+
+10
+00:01:12.279 --> 00:01:22.060
+Los horarios asignados a las visitas son teóricos: ayudan a planificar la actividad, pero no restringen la hora real en la que el promotor puede hacer check-in.
+
+11
+00:01:22.060 --> 00:01:31.403
+Antes de que el promotor pueda crear rutas desde la aplicación, el equipo de Back Office debe habilitar los permisos correspondientes desde el Panel de Control.
+
+12
+00:01:31.403 --> 00:01:38.168
+Deben activarse las opciones Crear rutas desde la App y Añadir más establecimientos a la ruta desde la App.
+
+13
+00:01:38.168 --> 00:01:44.573
+Si estos permisos no están habilitados, la creación móvil no estará disponible para el promotor.
+
+14
+00:01:50.183 --> 00:01:54.923
+Comenzamos en el Panel de Control, dentro de la configuración de campaña.
+
+15
+00:01:56.183 --> 00:02:02.326
+Aquí comprobamos los permisos Crear rutas desde la App y Añadir más establecimientos a la ruta desde la App.
+
+16
+00:02:04.183 --> 00:02:08.793
+Después abrimos el Planificador Ruta y seleccionamos a Andrea Campos.
+
+17
+00:02:13.683 --> 00:02:20.204
+El histórico permite filtrar las visitas y consultar sus rutas, establecimientos, fechas y estados.
+
+18
+00:02:24.183 --> 00:02:30.185
+Pulsamos Crear ruta y definimos el nombre, la fecha, el color y la edición desde la aplicación.
+
+19
+00:02:33.683 --> 00:02:38.765
+En la siguiente etapa añadimos establecimientos con direcciones válidas de Madrid.
+
+20
+00:02:43.183 --> 00:02:48.866
+Cada visita conserva su establecimiento y un horario teórico para organizar la planificación.
+
+21
+00:02:52.683 --> 00:02:58.048
+Al calcular el recorrido, el mapa representa el orden original de las cinco visitas.
+
+22
+00:03:01.683 --> 00:03:06.800
+La ruta original suma una hora y quince minutos y treinta y seis kilómetros.
+
+23
+00:03:06.750 --> 00:03:12.564
+La optimizada reduce el recorrido a una hora y tres minutos y veintitrés coma nueve kilómetros.
+
+24
+00:03:15.683 --> 00:03:21.013
+Revisamos el nuevo orden y seleccionamos la alternativa optimizada antes de guardar.
+
+25
+00:03:24.592 --> 00:03:28.495
+En la Agenda localizamos el día y pulsamos Nueva ruta.
+
+26
+00:03:40.792 --> 00:03:44.577
+Pulsamos Nueva ruta para abrir el formulario de creación.
+
+27
+00:03:49.792 --> 00:03:55.806
+Introducimos el nombre, la fecha, el color y decidimos si será una ruta única o repetida.
+
+28
+00:04:02.792 --> 00:04:07.921
+Para incorporar la primera visita pulsamos Agregar visita y completamos sus datos.
+
+29
+00:04:16.792 --> 00:04:21.391
+Después abrimos el selector de establecimiento y utilizamos la búsqueda.
+
+30
+00:04:37.292 --> 00:04:41.843
+Seleccionamos el establecimiento de Madrid, Atocha cincuenta y cinco.
+
+31
+00:04:50.792 --> 00:04:56.287
+En el calendario arrastramos la primera franja para definir el inicio y el final teóricos.
+
+32
+00:05:05.792 --> 00:05:10.792
+La franja seleccionada queda marcada dentro del calendario de veinticuatro horas.
+
+33
+00:05:20.792 --> 00:05:26.475
+Regresamos al formulario y revisamos el establecimiento, las horas y las observaciones.
+
+34
+00:05:35.792 --> 00:05:40.626
+Guardamos la primera visita y repetimos el proceso para añadir una segunda.
+
+35
+00:05:50.792 --> 00:05:55.320
+En la segunda visita buscamos Serrano en el selector de establecimientos.
+
+36
+00:06:05.792 --> 00:06:08.905
+Elegimos el resultado correspondiente.
+
+37
+00:06:08.855 --> 00:06:13.383
+Los horarios son orientativos y no restringen la hora real del check-in.
+
+38
+00:06:24.425 --> 00:06:29.696
+La revisión final muestra Formación App Rutas, con las visitas de Atocha y Serrano.
+
+39
+00:06:36.625 --> 00:06:43.205
+Todavía podemos editar los datos, eliminar una visita o añadir nuevos establecimientos antes de confirmar.
+
+40
+00:06:50.625 --> 00:06:53.879
+Cuando todo es correcto pulsamos Crear ruta.
+
+41
+00:07:11.625 --> 00:07:15.834
+La aplicación confirma que la ruta ha sido creada correctamente.
+
+42
+00:07:18.625 --> 00:07:21.620
+Este aviso confirma la operación en la app.
+
+43
+00:07:21.570 --> 00:07:26.299
+La persistencia completa debe verificarse después en Agenda y Back Office.
+
+44
+00:07:30.058 --> 00:07:34.409
+Esta ruta reúne cinco visitas y permite comparar sus estados.
+
+45
+00:07:35.458 --> 00:07:40.729
+CheckOut Auto identifica una visita cerrada automáticamente por la geopermanencia.
+
+46
+00:07:42.458 --> 00:07:46.479
+Completada confirma que se realizaron el check-in y el check-out.
+
+47
+00:07:46.429 --> 00:07:49.554
+Cancelada corresponde a una visita anulada.
+
+48
+00:07:52.458 --> 00:07:55.724
+Programada identifica una visita pendiente.
+
+49
+00:07:55.674 --> 00:07:59.424
+Cada visita conserva su propio estado dentro de la ruta.
+
+50
+00:08:04.142 --> 00:08:09.200
+Para completar el catálogo buscamos una ruta histórica con una visita reagendada.
+
+51
+00:08:17.542 --> 00:08:23.025
+Desde la vista mensual retrocedemos por el calendario hasta noviembre de dos mil veinticinco.
+
+52
+00:08:32.542 --> 00:08:36.645
+Continuamos retrocediendo por los meses hasta llegar a noviembre.
+
+53
+00:08:43.042 --> 00:08:47.322
+Seleccionamos el día veinticuatro, donde aparece la ruta Test.
+
+54
+00:08:50.542 --> 00:08:54.386
+Desplegamos la ruta Test para consultar sus visitas.
+
+55
+00:08:54.542 --> 00:08:59.141
+BioVida Market está Cancelada y MaxAhorro Express, Reagendada.
+
+56
+00:08:59.091 --> 00:09:01.543
+Las demás siguen Programadas.
+
+57
+00:09:02.042 --> 00:09:06.924
+Reagendada es un estado verificado, distinto de editar el horario teórico.
+
+58
+00:09:07.881 --> 00:09:09.602
+En resumen.
+
+59
+00:09:09.552 --> 00:09:11.651
+Activa los permisos.
+
+60
+00:09:11.651 --> 00:09:13.963
+Planifica o crea la ruta.
+
+61
+00:09:13.963 --> 00:09:16.981
+Ejecuta las visitas desde la aplicación.
+
+62
+00:09:16.981 --> 00:09:20.142
+Comprueba su estado en Agenda y Back Office.
+
+63
+00:09:20.142 --> 00:09:24.340
+Así, cada ruta queda organizada
+y cada visita, verificada.

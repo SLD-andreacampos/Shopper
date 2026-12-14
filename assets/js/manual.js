@@ -45,7 +45,7 @@ addEventListener('keydown',e=>{
 });
 
 const article=document.querySelector('article');
-const headings=article?[...article.querySelectorAll(':scope > h2')]:[];
+const headings=article?[...article.querySelectorAll(':scope > h2, :scope > section[data-nav-section] > h2')]:[];
 if(article&&headings.length){
   const used=new Set();
   const slugify=text=>{
@@ -56,9 +56,13 @@ if(article&&headings.length){
     used.add(slug);
     return slug;
   };
-  headings.forEach(h=>{if(!h.id)h.id=slugify(h.textContent.trim())});
+  const sections=headings.map(heading=>({
+    heading,
+    target:heading.parentElement.matches('section[id]')?heading.parentElement:heading
+  }));
+  sections.forEach(({heading,target})=>{if(!target.id)target.id=slugify(heading.textContent.trim())});
 
-  const links=headings.map(h=>`<li><a href="#${h.id}">${h.textContent.trim()}</a></li>`).join('');
+  const links=sections.map(({heading,target})=>`<li><a href="#${target.id}">${heading.textContent.trim()}</a></li>`).join('');
   const sectionNav=document.createElement('nav');
   sectionNav.className='section-nav';
   sectionNav.setAttribute('aria-label','Contenido de este módulo');
@@ -81,7 +85,7 @@ if(article&&headings.length){
       const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];
       if(visible)markCurrent(visible.target.id);
     },{rootMargin:'-18% 0px -68% 0px'});
-    headings.forEach(h=>observer.observe(h));
+    sections.forEach(({target})=>observer.observe(target));
   }
 
   document.querySelectorAll('.section-nav a,.nav-submenu a').forEach(link=>link.addEventListener('click',event=>{

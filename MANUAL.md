@@ -717,16 +717,11 @@ Los informes, indicadores, listados y gráficos se ajustan al reporte o a los fi
 ## 10. Planificador de rutas
 <a id="rutas"></a>
 
-Consultar la agenda de cada usuario, cargar rutas programadas y revisar importaciones.
+Planificar, optimizar y ejecutar rutas entre Back Office y la app, y consultar la agenda operativa de cada usuario.
 
-**Requisitos:** Usuarios y PDV existentes; PDV disponibles para el usuario.  
-**Dónde está:** Planificador Rutas › Rutas
+### Módulo de Rutas
 
-### Nuevo módulo de Rutas — Próximamente · Enero 2027
-
-> **Aún no disponible.** Este apartado documenta una funcionalidad en preparación y verificada en un entorno de validación. Todavía no debe utilizarse como procedimiento operativo vigente. Enero de 2027 es la previsión indicada para su disponibilidad y deberá confirmarse cuando se publique la versión correspondiente.
-
-El nuevo recorrido conecta la planificación del equipo de Back Office con la operativa diaria del promotor. Todo el contenido siguiente pertenece al mismo submódulo **Nuevo módulo de Rutas**.
+El módulo conecta la planificación del equipo de Back Office con la operativa diaria del promotor. Todo el contenido siguiente pertenece al mismo submódulo **Módulo de Rutas**.
 
 - Un promotor puede tener varias rutas y cada ruta puede contener varias visitas.
 - Back Office permite crear rutas, añadir establecimientos, calcular el recorrido y comparar una alternativa optimizada.
@@ -1154,7 +1149,7 @@ Permite registrar desplazamientos realizados fuera del horario para que queden r
    ![Paso 3: Ruta con estado Completado](assets/screenshots-promotor/tracking-08.png)
 
 
-**Vídeos para Promotor:** [Abrir la formación completa de Jornadas, Fichajes y Rutas](pages/videos-formativos.html#formacion-completa) · [Abrir la videoteca de Promotor](pages/videos-formativos.html#promotor). El nuevo módulo de Rutas está identificado como **Próximamente · Enero 2027** porque la funcionalidad aún no está disponible.
+**Vídeos para Promotor:** [Abrir la formación completa de Jornadas, Fichajes y Rutas](pages/videos-formativos.html#formacion-completa) · [Abrir la videoteca de Promotor](pages/videos-formativos.html#promotor).
 <!-- FAQ-START -->
 ## Preguntas frecuentes
 <a id="preguntas-frecuentes"></a>
@@ -1193,9 +1188,6 @@ Comprueba la conexión y escribe una dirección más completa. Antes de guardar,
 
 Revisa que las tareas requeridas y sus campos obligatorios estén completados antes de abrir Check-out. [Abrir procedimiento](promotor-app.html#6-check-out-y-confirmacion).
 
-**¿El nuevo módulo de Rutas ya está disponible?**
-
-No. El manual lo presenta como anticipo con la etiqueta **Próximamente · Enero 2027**. La fecha es una previsión y la disponibilidad deberá confirmarse cuando se publique la versión correspondiente. [Consultar el anticipo funcional](pages/rutas.html#nuevo-modulo-rutas).
 
 ### Altas y gestión
 
@@ -1288,10 +1280,10 @@ Los 21 vídeos oficiales están agrupados por audiencia. En la versión HTML pue
 
 ### Formación completa: Back Office y app
 
-Recorridos narrados que conectan la configuración administrativa con la operativa real de la aplicación móvil. El nuevo módulo de Rutas se identifica como contenido de próxima disponibilidad.
+Recorridos narrados que conectan la configuración administrativa con la operativa real de la aplicación móvil.
 
 - **Jornadas y Fichajes · Back Office y app** — [Abrir vídeo](assets/videos/aracne-shopper-fichajes-dinamico-v6.mp4) · [Subtítulos](assets/videos/aracne-shopper-fichajes-dinamico-v6.srt)
-- **Nuevo módulo de Rutas · Back Office y app** — **Próximamente · Enero 2027**; funcionalidad aún no disponible — [Abrir vídeo](assets/videos/aracne-shopper-rutas-dinamico-v1.mp4) · [Subtítulos](assets/videos/aracne-shopper-rutas-dinamico-v1.srt)
+- **Módulo de Rutas · Back Office y app** — [Abrir vídeo](assets/videos/aracne-shopper-rutas-dinamico-v1.mp4) · [Subtítulos](assets/videos/aracne-shopper-rutas-dinamico-v1.srt)
 
 
 ### Promotor

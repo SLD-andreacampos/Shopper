@@ -455,40 +455,52 @@ El equipo aparece con su supervisor y el número de comerciales seleccionados.
 ## 6. Notificaciones
 <a id="notificaciones"></a>
 
-Preparar y enviar comunicaciones a la aplicación móvil por rol o por usuario.
+Preparar y enviar comunicaciones a la aplicación móvil por rol o por usuario. Desde la versión 4.4.5 se pueden adjuntar archivos o enlazar URLs externas —por ejemplo, vídeos de formación en Campus Salesland—.
+
+> **Novedad v4.4.5:** El formulario de nueva notificación incluye ahora dos modos de adjunto: **Archivo** (como hasta ahora) y **URL**, que permite enlazar recursos externos directamente desde la notificación.
 
 **Requisitos:** Roles y usuarios disponibles en la campaña.  
-**Dónde está:** Gestión › Gestión Notificaciones  
-**Estado de ESPAÑA - DEMO:** El listado está vacío; Eliminar aparece deshabilitado.
+**Dónde está:** Gestión › Gestión Notificaciones
 
 ### Consultar notificaciones
 1. Utiliza el buscador o los filtros de título, mensaje, Tipo Notificación, usuario, rol, Adjunto y Fecha Creación.  
-   ![Listado de Notificaciones](assets/screenshots/notificaciones-01-listado.png)
+   ![Listado de Notificaciones](assets/screenshots/notificaciones-01-listado-v445.png)
 
 ### Crear una notificación
 1. Pulsa Nueva notificación.  
-   ![Acceso al alta](assets/screenshots/notificaciones-01-listado.png)
+   ![Acceso al alta](assets/screenshots/notificaciones-01-listado-v445.png)
 2. Elige Rol o Usuario.  
-   ![Selector de destinatario](assets/screenshots/notificaciones-04-selector-destinatario.png)
+   ![Selector de destinatario](assets/screenshots/notificaciones-04-selector-destinatario-v445.png)
 3. Por Rol, selecciona el rol destinatario.  
-   ![Envío por rol](assets/screenshots/notificaciones-05-envio-por-rol.png)
+   ![Envío por rol](assets/screenshots/notificaciones-03-alta-v445.png)
 4. Por Usuario, selecciona uno o varios usuarios.  
-   ![Selector de usuarios](assets/screenshots/notificaciones-08-selector-usuarios.png)
+   ![Selector de usuarios](assets/screenshots/notificaciones-08-selector-usuarios-v445.png)
 5. Introduce Asunto y Mensaje, ambos obligatorios.  
-   ![Contenido de la notificación](assets/screenshots/notificaciones-03-alta.png)
-6. Adjunta un archivo si corresponde.
-7. Revisa y pulsa Enviar únicamente cuando quieras remitirla a la app móvil.
+   ![Contenido de la notificación](assets/screenshots/notificaciones-12-formulario-completado.png)
+6. En la sección **Adjunto**, elige el modo de recurso:
+   - **Archivo** (pestaña por defecto): pulsa Adjuntar Archivo (máx. 10 MB).
+   - **URL** (v4.4.5): introduce la dirección del recurso externo.  
+   ![Adjunto con pestañas Archivo y URL](assets/screenshots/notificaciones-10-formulario-url.png)
+7. Revisa y pulsa Enviar únicamente cuando quieras remitirla a la app móvil.  
+   ![Formulario completado](assets/screenshots/notificaciones-12-formulario-completado.png)
 
 ### Menú de acciones
-1. El menú contiene Exportar y Eliminar.  
-   ![Menú de acciones](assets/screenshots/notificaciones-02-menu.png)
+1. Pulsa el botón de tres puntos (⋮) junto a Nueva notificación. El menú contiene Exportar y Eliminar.  
+   ![Menú de acciones](assets/screenshots/notificaciones-01-listado-v445.png)
 2. Exportar descarga ListadoNotificaciones.xlsx con título, mensaje, Tipo Notificación, usuario, rol, Adjunto y Fecha Creación.
-3. Eliminar está deshabilitado mientras no haya registros.
+
+### Recepción en la app móvil
+El promotor accede a Notificaciones desde el menú lateral de la app. Cada notificación muestra el asunto, el mensaje y una sección RECURSOS:
+- Si se adjuntó un **archivo**, aparece con icono de clip y botón de descarga.
+- Si se adjuntó una **URL** (v4.4.5), aparece con icono de enlace externo. Al pulsarla, se abre en el navegador integrado de la app.
+
+![Notificaciones en la app](assets/screenshots-promotor/notificaciones-02-lista-app.png)
+![URL abierta en navegador integrado](assets/screenshots-promotor/notificaciones-03-url-campus.png)
 
 ### Resultado esperado
-La notificación queda dirigida al rol o a los usuarios elegidos para su recepción en la aplicación móvil.
+La notificación queda dirigida al rol o a los usuarios elegidos para su recepción en la aplicación móvil. Si se adjuntó un archivo, el promotor lo podrá descargar; si se adjuntó una URL, podrá abrirla directamente en el navegador integrado de la app.
 
-**Cómo comprobarlo:** Localízala en el listado por asunto, usuario, rol o fecha cuando existan registros.
+**Cómo comprobarlo:** Localízala en el listado por asunto, usuario, rol o fecha. La columna Adjunto indica SÍ o NO según si incluye recurso.
 
 ### Problemas habituales
 - Si no aparece un usuario o rol, comprueba que exista en la campaña.
